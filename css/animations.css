@@ -1,0 +1,9 @@
+@keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes floatPortrait { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+.portrait-stage { animation: floatPortrait 6.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .story-section { height: auto; }
+  .story-sticky { position: static; height: auto; }
+  .horizontal-track { flex-wrap: wrap; padding: 0; }
+}

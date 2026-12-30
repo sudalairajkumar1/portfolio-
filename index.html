@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudalairajkumar — Python Developer | Interactive Portfolio</title>
+  <meta name="description" content="Ultra-advanced interactive developer portfolio of Sudalairajkumar, final-year CSE student & aspiring Python Developer." />
+  <meta name="keywords" content="Sudalairajkumar, Python Developer, Full Stack, AI, ML, GSAP, Lenis, Portfolio" />
+  <meta property="og:title" content="Sudalairajkumar — Python Developer" />
+  <meta property="og:description" content="Cinematic scroll storytelling, interactive 3D cards, and engineering projects." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23050811'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='44' font-weight='700' fill='%2338bdf8'>SR</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Cinematic Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark">SRK</div>
+      <div class="preloader-track"><div class="preloader-fill" id="preloaderFill"></div></div>
+      <div class="preloader-meta"><span id="preloaderPct">0%</span> · Initializing Motion Engine</div>
+    </div>
+  </div>
+
+  <!-- Top Scroll Progress + Side Section Rail -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <aside class="section-rail" aria-label="Section progress rail">
+    <a href="#hero" data-rail="hero" title="Hero"><span></span></a>
+    <a href="#about" data-rail="about" title="About"><span></span></a>
+    <a href="#story" data-rail="story" title="Story"><span></span></a>
+    <a href="#education" data-rail="education" title="Education"><span></span></a>
+    <a href="#skills" data-rail="skills" title="Skills"><span></span></a>
+    <a href="#projects" data-rail="projects" title="Projects"><span></span></a>
+    <a href="#experience" data-rail="experience" title="Experience"><span></span></a>
+    <a href="#contact" data-rail="contact" title="Contact"><span></span></a>
+  </aside>
+
+  <!-- Ambient Mesh Background -->
+  <div class="ambient-mesh" aria-hidden="true">
+    <div class="mesh-blob blob-a"></div>
+    <div class="mesh-blob blob-b"></div>
+    <div class="mesh-blob blob-c"></div>
+    <div class="grid-lines"></div>
+  </div>
+
+  <!-- Desktop Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-wrap">
+      <a href="#hero" class="brand">SRK<span class="dot">.</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#story" class="nav-link">Story</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-btn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="smooth-wrapper">
+    <!-- HERO (Left Intro, Right Original Photo) -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="status-pill hero-anim">
+            <span class="pulse"></span>
+            <span>Python Developer · Srivilliputtur, India</span>
+          </div>
+          <h1 class="hero-title hero-anim">
+            Hi, I'm <span class="grad-text">Sudalairajkumar</span>.
+          </h1>
+          <div class="hero-role hero-anim">
+            <span id="typingText">Python Developer</span><span class="caret">|</span>
+          </div>
+          <p class="hero-copy hero-anim">
+            I am a final-year Computer Science and Engineering student passionate about Python development, software engineering, and building practical technology solutions.
+          </p>
+          <div class="hero-cta hero-anim">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>View My Projects</span>
+              <i data-lucide="arrow-down-right"></i>
+            </a>
+            <a href="assets/resume/resume.pdf" download class="btn btn-glass magnetic">
+              <i data-lucide="download"></i>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-outline magnetic">
+              <span>Contact Me</span>
+            </a>
+          </div>
+          <div class="hero-links hero-anim">
+            <a href="https://github.com/sudalairajkumar1" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="github"></i><span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/sudalairajkumar-r-951988343/" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="linkedin"></i><span>LinkedIn</span>
+            </a>
+            <a href="mailto:sudalairajkumar144@gmail.com">
+              <i data-lucide="mail"></i><span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="portrait-stage" id="portraitStage">
+            <div class="portrait-halo"></div>
+            <div class="portrait-frame-ring"></div>
+            <div class="portrait-card">
+              <img
+                src="assets/images/profile.webp"
+                alt="Sudalairajkumar portrait"
+                class="portrait-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="portrait-placeholder" style="display:none;">
+                <i data-lucide="user"></i>
+                <strong>Save your uploaded photo as</strong>
+                <code>assets/images/profile.webp</code>
+              </div>
+            </div>
+            <div class="floating-badge badge-top">
+              <i data-lucide="terminal"></i>
+              <span>Python & Backend</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <i data-lucide="sparkles"></i>
+              <span>AI & Security</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">01 · About Me</span>
+          <h2 class="sec-title split-reveal">Engineering practical software with clarity.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="panel scroll-card">
+            <h3>Biography & Objective</h3>
+            <p>
+              I am a final-year Computer Science and Engineering student with a strong passion for Python development and software engineering. I am interested in building practical applications, exploring backend development, full-stack technologies, and Artificial Intelligence.
+            </p>
+            <p>
+              I enjoy solving problems, learning new technologies, and continuously improving my technical skills. My goal is to become a professional Python Developer and contribute to developing impactful software solutions.
+            </p>
+          </div>
+          <div class="about-side">
+            <div class="panel scroll-card">
+              <h4>Technical Interests</h4>
+              <div class="chips">
+                <span>Python Development</span>
+                <span>Full Stack Web</span>
+                <span>Backend Systems</span>
+                <span>Artificial Intelligence</span>
+              </div>
+            </div>
+            <div class="panel scroll-card">
+              <h4>Core Strengths</h4>
+              <div class="chips">
+                <span>Problem Solving</span>
+                <span>Quick Learning</span>
+                <span>Logical Thinking</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PINNED SCROLL STORYTELLING & HORIZONTAL TRACK -->
+    <section id="story" class="story-section">
+      <div class="story-sticky">
+        <div class="container story-header">
+          <span class="sec-tag">02 · Scroll Choreography</span>
+          <h2 class="sec-title">How I Build Systems</h2>
+          <div class="story-meter"><div id="storyMeterFill"></div></div>
+        </div>
+        <div class="horizontal-track" id="horizontalTrack">
+          <article class="story-slide panel">
+            <span class="slide-num">STEP 01</span>
+            <h3>Problem Decomposition</h3>
+            <p>Breaking complex requirements into clean data flows, clear schemas, and testable Python modules.</p>
+          </article>
+          <article class="story-slide panel">
+            <span class="slide-num">STEP 02</span>
+            <h3>Backend & Data Integrity</h3>
+            <p>Designing reliable SQL/MySQL structures and APIs with predictable error handling and security in mind.</p>
+          </article>
+          <article class="story-slide panel">
+            <span class="slide-num">STEP 03</span>
+            <h3>Applied AI & Detection</h3>
+            <p>Experimenting with ML/NLP pipelines such as Random Forest and Naive Bayes for real-world threat signals.</p>
+          </article>
+          <article class="story-slide panel">
+            <span class="slide-num">STEP 04</span>
+            <h3>Motion-Crafted Interfaces</h3>
+            <p>Pairing responsive layouts with GPU-accelerated transitions that respect accessibility and reduced motion.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">03 · Education</span>
+          <h2 class="sec-title">Academic Timeline</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-progress" id="timelineProgress"></div>
+          <div class="tl-item scroll-card">
+            <span class="tl-period">2023 – 2027 · Expected April 2027</span>
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p>P.S.R. Engineering College (Autonomous), Sivakasi · <strong>CGPA: 6.6 / 10</strong></p>
+          </div>
+          <div class="tl-item scroll-card">
+            <span class="tl-period">12th Standard</span>
+            <h3>Higher Secondary Certificate</h3>
+            <p>Valluvar Vidhyalaya Matric.Hr.Sec.School · Tamil Nadu State Board · <strong>Marks: 505</strong></p>
+          </div>
+          <div class="tl-item scroll-card">
+            <span class="tl-period">10th Standard</span>
+            <h3>Secondary School Leaving Certificate</h3>
+            <p>Valluvar Vidhyalaya Matric.Hr.Sec.School · Tamil Nadu State Board · <strong>All subjects passed</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">04 · Technical Skills</span>
+          <h2 class="sec-title">Skill Matrix</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="panel scroll-card">
+            <h3>Programming</h3>
+            <div class="skill-row"><span>Python</span><em class="badge mid">Intermediate</em></div>
+            <div class="skill-row"><span>JavaScript</span><em class="badge mid">Intermediate</em></div>
+          </div>
+          <div class="panel scroll-card">
+            <h3>Frontend</h3>
+            <div class="skill-row"><span>HTML</span><em class="badge adv">Advanced</em></div>
+            <div class="skill-row"><span>CSS</span><em class="badge adv">Advanced</em></div>
+            <div class="skill-row"><span>React.js</span><em class="badge beg">Beginner</em></div>
+          </div>
+          <div class="panel scroll-card">
+            <h3>Backend & Database</h3>
+            <div class="skill-row"><span>Express.js</span><em class="badge beg">Beginner</em></div>
+            <div class="skill-row"><span>SQL</span><em class="badge mid">Intermediate</em></div>
+            <div class="skill-row"><span>MySQL</span><em class="badge mid">Intermediate</em></div>
+          </div>
+          <div class="panel scroll-card">
+            <h3>Tools</h3>
+            <div class="skill-row"><span>Git</span><em class="badge mid">Intermediate</em></div>
+            <div class="skill-row"><span>GitHub</span><em class="badge mid">Intermediate</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">05 · Project Showcase</span>
+          <h2 class="sec-title">Interactive Works</h2>
+        </div>
+        <div class="filters" role="tablist">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="ai">AI / ML</button>
+          <button class="filter-btn" data-filter="security">Security</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & CERTIFICATIONS -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">06 · Experience & Credentials</span>
+          <h2 class="sec-title">Internship & Editable Placeholders</h2>
+        </div>
+        <div class="exp-grid">
+          <div class="panel scroll-card">
+            <span class="tl-period">November – December 2025</span>
+            <h3>J2EE Development Intern</h3>
+            <p>Gateway Software Solutions</p>
+            <p class="muted">Editable slot: add confirmed responsibilities and outcomes when ready.</p>
+          </div>
+          <div class="panel scroll-card">
+            <span class="tl-period">Editable Placeholder</span>
+            <h3>Certifications, Courses & Hackathons</h3>
+            <p class="muted">Add verified certificates, online training, awards, or academic honors here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">07 · Contact</span>
+          <h2 class="sec-title">Start a Conversation</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <a href="mailto:sudalairajkumar144@gmail.com" class="panel scroll-card">
+              <strong>Email</strong><span>sudalairajkumar144@gmail.com</span>
+            </a>
+            <a href="https://github.com/sudalairajkumar1" target="_blank" rel="noopener noreferrer" class="panel scroll-card">
+              <strong>GitHub</strong><span>github.com/sudalairajkumar1</span>
+            </a>
+            <a href="https://www.linkedin.com/in/sudalairajkumar-r-951988343/" target="_blank" rel="noopener noreferrer" class="panel scroll-card">
+              <strong>LinkedIn</strong><span>sudalairajkumar-r-951988343</span>
+            </a>
+          </div>
+          <form id="contactForm" class="panel scroll-card" novalidate>
+            <label>Name <input type="text" id="name" required placeholder="Your name" /></label>
+            <span class="err" id="nameError"></span>
+            <label>Email <input type="email" id="email" required placeholder="you@example.com" /></label>
+            <span class="err" id="emailError"></span>
+            <label>Message <textarea id="message" rows="4" required placeholder="Your message..."></textarea></label>
+            <span class="err" id="messageError"></span>
+            <button type="submit" class="btn btn-primary magnetic">Send Message</button>
+            <p id="formStatus" class="status-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box panel">
+      <button id="modalClose" class="icon-btn modal-close" aria-label="Close"><i data-lucide="x"></i></button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <span>&copy; <span id="year"></span> Sudalairajkumar</span>
+      <button id="backToTop" class="icon-btn" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

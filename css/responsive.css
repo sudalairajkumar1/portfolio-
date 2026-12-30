@@ -1,0 +1,13 @@
+@media (max-width: 960px) {
+  .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .hero-right { order: 2; }
+  .hero-left { order: 1; }
+  .section-rail { display: none; }
+  .badge-top { left: 10px; }
+  .badge-bottom { right: 10px; }
+}
+@media (max-width: 768px) {
+  .nav-links { position: fixed; top: 72px; right: -100%; width: 230px; flex-direction: column; background: var(--elevated); border: 1px solid var(--border); border-radius: 16px; padding: 1.4rem; transition: right 0.3s ease; }
+  .nav-links.open { right: 4%; }
+  .mobile-btn { display: flex; }
+}
